@@ -220,6 +220,58 @@
   .fk{font-family:'Space Mono',monospace;font-weight:700;font-size:14px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:#2a2017;color:var(--ivory);cursor:pointer}
   .fk:hover{border-color:var(--brass);transform:translateY(-1px)}
   .result-big{text-align:center;font-family:'Fraunces',serif;font-size:40px;font-weight:600;margin:8px 0}
+  /* motivation layer */
+  .motiv-banner{background:linear-gradient(110deg,#3a2c19,#241a10);border:1px solid var(--brass);border-radius:12px;padding:13px 16px;margin-bottom:12px;font-size:14px;line-height:1.5;display:flex;align-items:center;gap:10px}
+  .motiv-banner .mb-ic{font-size:20px;flex-shrink:0}
+  .motiv-banner.safe{border-color:#4a7fb5}
+  .roulette-card{background:linear-gradient(180deg,#2c2118,#221913);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+  .roulette-card .rc-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);opacity:.85}
+  .roulette-card .rc-scale{font-family:'Fraunces',serif;font-size:22px;font-weight:600}
+  .roulette-card .rc-twist{font-size:13px;color:var(--ivory-dim);margin-top:8px;line-height:1.5}
+  .roulette-card .rc-twist b{color:var(--ivory)}
+  .roulette-card .rc-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .keepalive{text-align:center;font-size:13px;color:var(--ivory-dim);opacity:.85;margin-top:-4px;margin-bottom:8px}
+  .ka-btn{background:none;border:none;color:var(--brass-bright);font-family:'Inter';font-size:13px;font-weight:600;cursor:pointer;text-decoration:underline;padding:0}
+  .chain-head{display:flex;align-items:center;justify-content:center;gap:16px;margin:4px 0 12px}
+  .chain-head span{font-family:'Fraunces',serif;font-size:17px;font-weight:600;min-width:160px;text-align:center}
+  .cal-nav{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#2c2118;color:var(--ivory);font-size:18px;cursor:pointer}
+  .cal-nav:hover{border-color:var(--brass)}
+  .chain-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:430px;margin:0 auto 10px}
+  .chain-dow{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--ivory-dim);opacity:.5;text-align:center;padding-bottom:2px}
+  .cal-cell{aspect-ratio:1;border-radius:7px;display:grid;place-items:center;font-family:'Space Mono',monospace;font-size:11px;background:#241a12;border:1.5px solid transparent;color:var(--ivory-dim)}
+  .cal-cell.empty{background:transparent}
+  .cal-cell.future{opacity:.3}
+  .cal-cell.today{border-color:var(--brass-bright)}
+  .cal-cell.p1{background:#3a4a30;color:#dfe8d2}
+  .cal-cell.p2{background:#56703f;color:#fff}
+  .cal-cell.p3{background:#6E8B5B;color:#fff}
+  .cal-cell.frozen{background:#2d4a63;color:#cfe6f5}
+  .chain-legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:11px;color:var(--ivory-dim);opacity:.78;margin-bottom:10px}
+  .chain-legend span{display:flex;align-items:center;gap:5px}
+  .chain-legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  .reward-add{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+  .reward-add input{background:var(--ink);border:1px solid var(--line);color:var(--ivory);border-radius:9px;padding:10px 12px;font-family:'Inter';font-size:14px}
+  .reward-add #rwText{flex:1;min-width:150px}
+  .reward-add #rwCost{width:84px;font-family:'Space Mono',monospace;text-align:center}
+  .reward-row{display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#2a2017,#211812);border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin-bottom:9px}
+  .reward-row.claimed{opacity:.6}
+  .reward-main{flex:1;min-width:0}
+  .reward-txt{font-weight:600;font-size:14px}
+  .reward-txt.claimed{text-decoration:line-through}
+  .reward-bar{height:7px;background:var(--ink);border-radius:5px;margin-top:7px;overflow:hidden}
+  .reward-bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--brass),var(--brass-bright));border-radius:5px}
+  .reward-meta{font-family:'Space Mono',monospace;font-size:11px;color:var(--ivory-dim);opacity:.8;margin-top:5px}
+  .reward-claim{font-family:'Inter';font-weight:600;font-size:13px;padding:8px 14px;border-radius:9px;border:1px solid var(--brass);background:var(--brass);color:var(--walnut-deep);cursor:pointer;flex-shrink:0}
+  .reward-claim:disabled{background:#2c2118;color:var(--ivory-dim);border-color:var(--line);cursor:not-allowed;opacity:.7}
+  .reward-claim.got{background:none;border:none;color:var(--good);cursor:default}
+  .reward-del{background:none;border:none;color:var(--ivory-dim);opacity:.4;cursor:pointer;font-size:15px;flex-shrink:0}
+  .reward-del:hover{opacity:.9;color:var(--bad)}
+  .play-group-h{font-family:'Fraunces',serif;font-size:18px;font-weight:600;margin:22px 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .pgh-sub{font-family:'Inter';font-size:12px;font-weight:400;color:var(--ivory-dim);opacity:.7;letter-spacing:0}
+  .level-card.locked{opacity:.5;cursor:not-allowed}
+  .level-card.locked:hover{transform:none;border-color:var(--line)}
+  .stars{color:var(--brass-bright);letter-spacing:1px;font-size:14px}
+  .play-timer{text-align:center;font-family:'Space Mono',monospace;font-size:22px;font-weight:700;color:var(--brass-bright);margin-top:8px}
   @media(max-width:620px){
     .statusbar{grid-template-columns:1fr 1fr;gap:10px}
     .panel.lvlpanel{grid-column:1/-1}
@@ -235,7 +287,7 @@
   <header>
     <div class="brand">
       <h1>Practice <span class="accent">Room</span></h1>
-      <span class="tag">your daily piano studio</span>
+      <span class="tag">your daily piano studio · v2.0</span>
     </div>
     <div class="statusbar">
       <div class="panel lvlpanel">
@@ -271,6 +323,8 @@
 
   <!-- TODAY -->
   <section class="view active" id="v-today">
+    <div id="motivBanner" class="motiv-banner"></div>
+    <div id="rouletteCard" class="roulette-card"></div>
     <h2 class="section-h">Today's routine</h2>
     <p class="section-sub">Tick off each block as you go. Finish all four core blocks for a bonus and the <b>Full Routine</b> badge. Tap a block to read how to practice it.</p>
     <div id="itinerary"></div>
@@ -284,6 +338,7 @@
       <textarea class="notes-in" id="notesIn" placeholder="Session notes — what went well, what to revisit tomorrow..."></textarea>
       <div class="timer-row"><button class="btn primary" id="logBtn">Log this session</button></div>
     </div>
+    <div class="keepalive">Short on time? <button class="ka-btn" id="keepAliveBtn">Log a 2-minute keep-alive</button> to protect your streak.</div>
   </section>
 
   <!-- QUIZ / NOTE TRAINER -->
@@ -337,8 +392,13 @@
       <h2 class="section-h">Play Along <span style="font-size:13px;color:var(--brass)">· microphone mode</span></h2>
       <p class="section-sub">Actually play the notes on your piano — the app listens through your mic and checks each one. Lower levels wait for the right note; higher levels score every note in a melody and tally your hits and misses at the end. Pick a level to begin (you'll be asked for mic permission).</p>
       <div class="mic-status"><span class="mic-dot" id="micDot"></span><span id="micText">microphone off — tap a level to start</span></div>
+      <h3 class="play-group-h">Melody Levels <span class="pgh-sub">build from single notes to full tunes</span></h3>
       <div class="level-cards" id="levelCards"></div>
       <div id="micErrorBox"></div>
+      <h3 class="play-group-h">Scale Lab <span class="pgh-sub">scales, but timed — race the clock for 3 stars ★</span></h3>
+      <div class="level-cards" id="scaleCards"></div>
+      <h3 class="play-group-h">Songs <span class="pgh-sub">unlock real tunes by mastering your scales &amp; levels</span></h3>
+      <div class="level-cards" id="songCards"></div>
       <p class="section-sub" style="margin-top:16px;font-size:12px">Tip: play single notes clearly and let each ring. A real acoustic or digital piano works best; very noisy rooms can confuse the listener. Pitch is matched by note name, so octave doesn't have to be exact.</p>
     </div>
 
@@ -356,6 +416,7 @@
         <div class="ps"><div class="psn" style="color:var(--bad)" id="scMiss">0</div><div class="psl">Missed</div></div>
         <div class="ps"><div class="psn" id="scLeft">0</div><div class="psl">Left</div></div>
       </div>
+      <div class="play-timer" id="playTimer" style="display:none">0.0s</div>
       <div id="fallbackWrap" style="display:none;text-align:center;margin-top:10px">
         <div class="section-sub" style="margin:0 0 6px">Mic blocked? Tap the note you just played to continue:</div>
         <div class="fallback-keys" id="fallbackKeys"></div>
@@ -391,6 +452,21 @@
       <div class="stat"><div class="n" id="sNoteRun">0</div><div class="l">Best note run</div></div>
       <div class="stat"><div class="n" id="sLevel">1</div><div class="l">Level</div></div>
     </div>
+    <h2 class="section-h" style="font-size:20px">Your practice chain</h2>
+    <p class="section-sub" style="margin-bottom:10px">Don't break the chain. Every day you practice fills a square — darker green means more minutes. Frozen days (❄) are streaks you saved.</p>
+    <div class="chain-head"><button class="cal-nav" id="calPrev">‹</button><span id="calLabel"></span><button class="cal-nav" id="calNext">›</button></div>
+    <div class="chain-grid" id="chainGrid"></div>
+    <div class="chain-legend" id="chainLegend"></div>
+
+    <h2 class="section-h" style="font-size:20px">Rewards you've set</h2>
+    <p class="section-sub" style="margin-bottom:12px">Give your XP real-world meaning. Name a treat and the XP it should cost — claim it once you hit the number. (Claiming doesn't spend XP; it just marks that you earned it.)</p>
+    <div class="reward-add">
+      <input id="rwText" placeholder="e.g. Buy that sheet music" maxlength="60">
+      <input id="rwCost" type="number" min="10" step="10" placeholder="XP">
+      <button class="btn" id="rwAdd">Add</button>
+    </div>
+    <div id="rewardList"></div>
+
     <h2 class="section-h" style="font-size:20px">Achievements <span id="achCount" style="font-family:'Space Mono';font-size:14px;color:var(--brass)"></span></h2>
     <div class="ach-grid" id="achGrid"></div>
   </section>
@@ -527,6 +603,13 @@ const ACHIEVEMENTS = [
   {id:"playfirst", ic:"♫", nm:"Good Ear",         ds:"Finish a Play-Along level",       test:s=>s.pAny},
   {id:"playperfect",ic:"◉",nm:"Pitch Perfect",    ds:"Clear a scored level, no misses",  test:s=>s.pPerfect},
   {id:"playmaster",ic:"♪", nm:"Melody Master",    ds:"Complete Play-Along Level 5",     test:s=>s.pLvl5},
+  {id:"scalefirst",ic:"♩", nm:"Scale Starter",    ds:"Finish a Scale Lab scale",        test:s=>s.scalesDone>=1},
+  {id:"scale3",    ic:"✦", nm:"Three-Star Scale", ds:"Earn 3 stars on any scale",       test:s=>s.anyScale3},
+  {id:"songfirst", ic:"♫", nm:"First Song",        ds:"Play a full song",                test:s=>s.songsDone>=1},
+  {id:"songall",   ic:"♬", nm:"Songbird",          ds:"Complete every song",             test:s=>s.allSongs},
+  {id:"freezeuse", ic:"❄", nm:"Saved by the Freeze",ds:"Use a streak freeze",            test:s=>s.freezeUsed},
+  {id:"rewardone", ic:"🎁",nm:"Treat Yourself",    ds:"Claim a reward you set",          test:s=>s.rewardsClaimed>=1},
+  {id:"roulette5", ic:"🎲",nm:"Spin Doctor",       ds:"Do 5 daily scale roulettes",      test:s=>s.rouletteDone>=5},
 ];
 
 /* ============ QUIZ DATA ============ */
@@ -544,7 +627,7 @@ const BLACK=[
 /* ============ STORAGE ============ */
 const KEY = "practiceroom_v1";
 let MEM = null;
-function defaultState(){ return {sessions:[], unlocked:{}, quiz:{correct:0,attempts:0,best:0,streak:0,xp:0,treble:0,bass:0}, play:{xp:0, levels:{}}}; }
+function defaultState(){ return {sessions:[], unlocked:{}, quiz:{correct:0,attempts:0,best:0,streak:0,xp:0,treble:0,bass:0}, play:{xp:0, levels:{}}, scales:{}, songs:{}, rewards:[], roulette:{dates:[]}, freeze:{tokens:1, frozenDays:[], lastGrant:null, everUsed:false}}; }
 async function loadState(){
   try{ const r = await window.storage.get(KEY); if(r&&r.value) return migrate(JSON.parse(r.value)); }
   catch(e){ if(MEM) return MEM; }
@@ -558,6 +641,13 @@ function migrate(s){
   if(!s.play) s.play={xp:0, levels:{}};
   if(typeof s.play.xp!=="number") s.play.xp=0;
   if(!s.play.levels) s.play.levels={};
+  if(!s.scales) s.scales={};
+  if(!s.songs) s.songs={};
+  if(!Array.isArray(s.rewards)) s.rewards=[];
+  if(!s.roulette||!Array.isArray(s.roulette.dates)) s.roulette={dates:[]};
+  if(!s.freeze) s.freeze={tokens:1, frozenDays:[], lastGrant:null, everUsed:false};
+  if(typeof s.freeze.tokens!=="number") s.freeze.tokens=1;
+  if(!Array.isArray(s.freeze.frozenDays)) s.freeze.frozenDays=[];
   return s;
 }
 async function saveState(s){ MEM=s; try{ await window.storage.set(KEY, JSON.stringify(s)); }catch(e){ console.warn("storage unavailable, session-only", e); } }
@@ -584,14 +674,17 @@ function derive(state){
   const days=Object.keys(byDay).sort();
   let maxDay=0, fullDays=0;
   days.forEach(d=>{ maxDay=Math.max(maxDay,byDay[d].min); if(CORE.every(c=>byDay[d].segs.has(c))) fullDays++; });
+  const freeze=state.freeze||{}, frozenArr=freeze.frozenDays||[];
+  const allSet=new Set(days); frozenArr.forEach(f=>allSet.add(f));
+  const allDays=[...allSet].sort();   // practice days + frozen bridges, for streak continuity
   let best=0, cur=0, prev=null;
-  days.forEach(d=>{ if(prev){ const diff=(new Date(d)-new Date(prev))/86400000; cur=diff===1?cur+1:1; } else cur=1; best=Math.max(best,cur); prev=d; });
+  allDays.forEach(d=>{ if(prev){ const diff=(new Date(d)-new Date(prev))/86400000; cur=diff===1?cur+1:1; } else cur=1; best=Math.max(best,cur); prev=d; });
   let curStreak=0;
-  if(days.length){
+  if(allDays.length){
     const t=todayStr(); const y=new Date(); y.setDate(y.getDate()-1);
     const yStr=y.getFullYear()+"-"+String(y.getMonth()+1).padStart(2,"0")+"-"+String(y.getDate()).padStart(2,"0");
-    const last=days[days.length-1];
-    if(last===t||last===yStr){ curStreak=1; for(let i=days.length-2;i>=0;i--){ if((new Date(days[i+1])-new Date(days[i]))/86400000===1) curStreak++; else break; } }
+    const last=allDays[allDays.length-1];
+    if(last===t||last===yStr){ curStreak=1; for(let i=allDays.length-2;i>=0;i--){ if((new Date(allDays[i+1])-new Date(allDays[i]))/86400000===1) curStreak++; else break; } }
   }
   const q=state.quiz;
   const pl=state.play||{levels:{}}, plLevels=pl.levels||{};
@@ -600,10 +693,19 @@ function derive(state){
   const pLvl5=!!(plLevels[5]&&plLevels[5].done);
   const totalXP=sessXP+(q.xp||0)+(pl.xp||0);
   const li=levelInfo(totalXP);
+  const scalesObj=state.scales||{}, songsObj=state.songs||{};
+  const scalesDone=Object.values(scalesObj).filter(x=>x.bestStars>=1).length;
+  const anyScale3=Object.values(scalesObj).some(x=>x.bestStars>=3);
+  const songsDone=Object.values(songsObj).filter(x=>x.done).length;
+  const allSongs=songsDone>=SONGS.length;
+  const rewardsClaimed=(state.rewards||[]).filter(r=>r.claimed).length;
+  const rouletteDone=((state.roulette&&state.roulette.dates)||[]).length;
   return {sessions:sessions.length, totalMin, totalXP, scaleS, readS, maxDay, fullDays, best, streak:curStreak,
     earlyBird, nightOwl, level:li.level, li, byDay, todayMin:(byDay[todayStr()]?.min)||0,
     qCorrect:q.correct, qAttempts:q.attempts, qBest:q.best, qStreak:q.streak, qTreble:q.treble, qBass:q.bass,
-    pAny, pPerfect, pLvl5};
+    pAny, pPerfect, pLvl5,
+    scalesDone, anyScale3, songsDone, allSongs, rewardsClaimed, rouletteDone,
+    freezeUsed:!!freeze.everUsed, freezeTokens:freeze.tokens||0};
 }
 
 /* ============ STATE ============ */
@@ -650,6 +752,7 @@ function renderProgress(d){
     grid.appendChild(el);
   });
   document.getElementById("achCount").textContent="("+got+"/"+ACHIEVEMENTS.length+")";
+  renderChain(); renderRewards(d);
 }
 
 function renderItinerary(){
@@ -693,11 +796,12 @@ async function logSession(){
   if(!minutes||minutes<1){ flashLog("Run the timer or enter minutes first."); return; }
   const segs=[...todayChecks], allCore=CORE.every(c=>todayChecks.has(c)), xp=minutes+(allCore?10:0);
   state.sessions.push({date:todayStr(), min:minutes, segs, notes:document.getElementById("notesIn").value.trim(), xp, hour:new Date().getHours()});
+  reconcileStreak(state);
   const d=derive(state); const newly=checkAchievements(d); await saveState(state);
   todayChecks=new Set(); elapsed=0; timerOn=false; clearInterval(ticker);
   document.getElementById("manualMin").value=""; document.getElementById("notesIn").value="";
   document.getElementById("startBtn").textContent="Start"; document.getElementById("resetTimer").disabled=true; updateClock();
-  renderItinerary(); renderHeader(derive(state)); renderProgress(derive(state)); renderLog();
+  renderItinerary(); renderHeader(d); renderProgress(d); renderLog(); renderTodayExtras(d);
   flashLog(`Logged ${minutes} min · +${xp} XP${allCore?" (full-routine bonus!)":""}`);
   newly.forEach(showToast);
 }
@@ -962,15 +1066,15 @@ function renderLevelCards(){
   });
 }
 function clearMicError(){ const b=document.getElementById("micErrorBox"); if(b) b.innerHTML=""; }
-function showMicError(err, levelN){
+function showMicError(err, label, tapFn){
   const b=document.getElementById("micErrorBox"); if(!b) return;
   let msg;
   if(err && (err.name==="NotAllowedError"||err.name==="SecurityError")) msg="Microphone permission was blocked. Look for a mic icon in your browser's address bar to allow it, then try again.";
   else if(err && err.name==="NotFoundError") msg="No microphone was found on this device.";
   else if(err && err.name==="NoApiError") msg="This browser can't reach the microphone here. The in-app preview often blocks mic access — try downloading this file and opening it directly in a browser (Chrome, Safari, Firefox).";
   else msg="Couldn't start the microphone. If you're in the in-app preview, mic access is often blocked — download the file and open it in a browser, or check your mic permissions.";
-  b.innerHTML=`<div class="mic-error"><b>Microphone unavailable.</b> ${msg}<div class="fallback-keys" style="margin-top:12px"><button class="fk" id="tapInstead">▶ Practice Level ${levelN} by tapping instead</button></div></div>`;
-  document.getElementById("tapInstead").addEventListener("click",()=>startLevel(levelN,true));
+  b.innerHTML=`<div class="mic-error"><b>Microphone unavailable.</b> ${msg}<div class="fallback-keys" style="margin-top:12px"><button class="fk" id="tapInstead">▶ Practice ${label} by tapping instead</button></div></div>`;
+  document.getElementById("tapInstead").addEventListener("click", tapFn);
 }
 
 async function startLevel(n, tapMode){
@@ -978,7 +1082,7 @@ async function startLevel(n, tapMode){
   const L=PLAY_LEVELS[n-1];
   if(!tapMode){
     try{ await ensureMic(); if(audioCtx.state==="suspended") await audioCtx.resume(); }
-    catch(e){ showMicError(e,n); return; }
+    catch(e){ showMicError(e, "Level "+n, ()=>startLevel(n,true)); return; }
   }
   playState={L, seq:L.seq.map(s=>({name:s.replace(/[0-9]/g,""), pc:nameToPc(s)})), idx:0, hits:0, miss:0, attempts:0,
              strict:L.strict, running:true, candNote:-1, candCount:0, tapMode:!!tapMode};
@@ -1009,6 +1113,7 @@ function tick(){
     liveReadout(null);
     if(rms<0.01){ playState.candNote=-1; playState.candCount=0; }
   }
+  if(playState.timed && playState.startTime){ const tEl=document.getElementById("playTimer"); if(tEl) tEl.textContent=((performance.now()-playState.startTime)/1000).toFixed(1)+"s"; }
   rafId=requestAnimationFrame(tick);
 }
 function liveReadout(info){
@@ -1020,6 +1125,7 @@ function liveReadout(info){
 }
 function registerNote(info){
   const ps=playState; if(!ps||!ps.running) return;
+  if(ps.timed && ps.startTime==null) ps.startTime=performance.now();
   const target=ps.seq[ps.idx], ok=info.pc===target.pc;
   const tnote=document.getElementById("tgtNote");
   if(ps.strict){
@@ -1052,6 +1158,8 @@ function updateScore(){ const ps=playState; document.getElementById("scHit").tex
 
 async function finishLevel(){
   const ps=playState; ps.running=false; if(rafId){ cancelAnimationFrame(rafId); rafId=null; }
+  if(ps.kind==="scale") return finishScale(ps);
+  if(ps.kind==="song") return finishSong(ps);
   const total=ps.seq.length, correct=ps.hits, perfect=ps.strict && ps.miss===0;
   const xp = correct*2 + 15 + (perfect?10:0);
   if(!state.play) state.play={xp:0,levels:{}};
@@ -1060,21 +1168,14 @@ async function finishLevel(){
   state.play.levels[ps.L.n]={done:true, total, bestCorrect:Math.max(prev.bestCorrect||0,correct), perfect: prev.perfect||perfect};
   const d=derive(state); const newly=checkAchievements(d); await saveState(state);
   renderHeader(d); renderProgress(d); renderLevelCards();
-  showResult(ps, correct, total, perfect, xp);
+  retryFn=()=>startLevel(ps.L.n, ps.tapMode);
+  nextFn = ps.L.n<PLAY_LEVELS.length ? ()=>startLevel(ps.L.n+1,false) : null;
+  renderResult({ big:correct+" / "+total,
+    line: perfect?"Flawless — every note correct!":(ps.strict?`${total-correct} missed`:`nice work — ${ps.attempts} extra ${ps.attempts===1?"try":"tries"} along the way`),
+    tiles:[{n:correct,l:"Correct",color:"var(--good)"}].concat(ps.strict?[{n:total-correct,l:"Missed",color:"var(--bad)"}]:[]).concat([{n:"+"+xp,l:"XP",color:"var(--brass-bright)"}]),
+    showNext: ps.L.n<PLAY_LEVELS.length, nextLabel:`Level ${ps.L.n+1} →` });
   if(!ps.tapMode) releaseMic(); setMicDot(false);
   newly.forEach(showToast);
-}
-function showResult(ps, correct, total, perfect, xp){
-  showPlayPanel("playResult");
-  document.getElementById("resultBig").textContent=correct+" / "+total;
-  let line = perfect ? "Flawless — every note correct!" : (ps.strict ? `${total-correct} missed` : `nice work — ${ps.attempts} extra ${ps.attempts===1?"try":"tries"} along the way`);
-  document.getElementById("resultLine").textContent=line;
-  const rs=document.getElementById("resultScore");
-  rs.innerHTML=`<div class="ps"><div class="psn" style="color:var(--good)">${correct}</div><div class="psl">Correct</div></div>`
-    + (ps.strict?`<div class="ps"><div class="psn" style="color:var(--bad)">${total-correct}</div><div class="psl">Missed</div></div>`:"")
-    + `<div class="ps"><div class="psn" style="color:var(--brass-bright)">+${xp}</div><div class="psl">XP</div></div>`;
-  const next=document.getElementById("playNext");
-  if(ps.L.n>=PLAY_LEVELS.length){ next.style.display="none"; } else { next.style.display=""; next.textContent=`Level ${ps.L.n+1} →`; }
 }
 function stopPlaySession(silent){
   if(playState) playState.running=false;
@@ -1084,8 +1185,247 @@ function stopPlaySession(silent){
   playState=null;
 }
 
+/* ============ MOTIVATION LAYER ============ */
+function daysBetween(a,b){ return Math.round((new Date(b)-new Date(a))/86400000); }
+function shiftDate(str,n){ const d=new Date(str); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); }
+
+const SCALES=[
+  {id:"cmaj",   name:"C Major",            par:16000, twostar:26000, notes:["C4","D4","E4","F4","G4","A4","B4","C5"]},
+  {id:"gmaj",   name:"G Major",            par:17000, twostar:27000, notes:["G4","A4","B4","C5","D5","E5","F#5","G5"]},
+  {id:"fmaj",   name:"F Major",            par:17000, twostar:27000, notes:["F4","G4","A4","Bb4","C5","D5","E5","F5"]},
+  {id:"amin",   name:"A Minor",            par:17000, twostar:27000, notes:["A4","B4","C5","D5","E5","F5","G5","A5"]},
+  {id:"cmajUD", name:"C Major · up & down",par:30000, twostar:46000, notes:["C4","D4","E4","F4","G4","A4","B4","C5","B4","A4","G4","F4","E4","D4","C4"]},
+  {id:"chrom",  name:"C Chromatic",        par:30000, twostar:46000, notes:["C4","C#4","D4","D#4","E4","F4","F#4","G4","G#4","A4","A#4","B4","C5"]},
+];
+const SONGS=[
+  {id:"odejoy", name:"Ode to Joy",            by:"Beethoven · public domain", need:{scale:"cmaj",stars:1},
+   notes:["E4","E4","F4","G4","G4","F4","E4","D4","C4","C4","D4","E4","E4","D4","D4"]},
+  {id:"twinkle",name:"Twinkle, Twinkle",      by:"traditional",               need:{scale:"cmaj",stars:2},
+   notes:["C4","C4","G4","G4","A4","A4","G4","F4","F4","E4","E4","D4","D4","C4"]},
+  {id:"mary",   name:"Mary Had a Little Lamb", by:"traditional",              need:{level:3},
+   notes:["E4","D4","C4","D4","E4","E4","E4","D4","D4","D4","E4","G4","G4"]},
+  {id:"jingle", name:"Jingle Bells · chorus",  by:"traditional",              need:{scale:"gmaj",stars:1},
+   notes:["E4","E4","E4","E4","E4","E4","E4","G4","C4","D4","E4"]},
+  {id:"amazing",name:"Amazing Grace · opening", by:"traditional",             need:{level:6},
+   notes:["G4","C5","E5","C5","E5","D5","C5","A4","G4"]},
+];
+const TWISTS=[
+  "Play it hands separately, then slowly bring them together.",
+  "Play it backwards — start at the top note and walk down first.",
+  "Swing it: long-short, long-short, like a lazy heartbeat.",
+  "Eyes closed. Feel for the keys instead of looking.",
+  "Staccato — crisp and detached, lift off every note.",
+  "Legato — glue the notes together, no gaps at all.",
+  "Soft then loud: whisper it once, then play it bold.",
+  "Alternate hands note by note: right, left, right, left.",
+  "Name each note out loud as you play it.",
+  "Set a slow pulse in your head (about 60 bpm) and never rush.",
+];
+const ROULETTE=SCALES;
+function dseed(str){ let h=2166136261>>>0; for(const c of str){ h^=c.charCodeAt(0); h=Math.imul(h,16777619)>>>0; } return h>>>0; }
+function todaysRoulette(){ const s=dseed(todayStr()); return { scale: ROULETTE[s%ROULETTE.length], twist: TWISTS[Math.floor(s/7)%TWISTS.length] }; }
+function scaleStars(acc, timeMs, par, two){ if(acc>=1 && timeMs<=par) return 3; if(acc>=0.8 && timeMs<=two) return 2; return 1; }
+function songUnlocked(song, d){ const n=song.need; if(n.level) return d.level>=n.level; if(n.scale){ const sc=(state.scales||{})[n.scale]; return !!(sc && (sc.bestStars||0)>=n.stars); } return true; }
+
+/* --- streak freeze reconciliation --- */
+function reconcileStreak(st){
+  if(!st.freeze) st.freeze={tokens:1, frozenDays:[], lastGrant:null, everUsed:false};
+  const f=st.freeze, t=todayStr();
+  if(!f.lastGrant){ f.lastGrant=t; }
+  else { const gap=daysBetween(f.lastGrant, t); if(gap>=7){ const grant=Math.floor(gap/7); f.tokens=Math.min(2,(f.tokens||0)+grant); f.lastGrant=shiftDate(f.lastGrant, grant*7); } }
+  let usedFreeze=false;
+  const realDays=[...new Set(st.sessions.map(s=>s.date))];
+  if(realDays.length){
+    const eff=new Set(realDays); f.frozenDays.forEach(d=>eff.add(d));
+    const effLast=[...eff].sort().pop();
+    if(daysBetween(effLast, t)===2 && (f.tokens||0)>0){
+      const bridge=shiftDate(t,-1);
+      if(!f.frozenDays.includes(bridge)){ f.frozenDays.push(bridge); f.tokens--; f.everUsed=true; usedFreeze=true; }
+    }
+  }
+  return {usedFreeze};
+}
+
+/* --- generic mic session for scales & songs (reuses the Play-Along engine) --- */
+let retryFn=null, nextFn=null;
+async function beginSession(seqNames, opts, tapMode){
+  clearMicError();
+  if(!tapMode){ try{ await ensureMic(); if(audioCtx.state==="suspended") await audioCtx.resume(); } catch(e){ showMicError(e, opts.label, ()=>beginSession(seqNames,opts,true)); return; } }
+  playState={ seq:seqNames.map(s=>({name:s.replace(/[0-9]/g,""), pc:nameToPc(s)})), idx:0, hits:0, miss:0, attempts:0,
+    strict:opts.strict, timed:!!opts.timed, kind:opts.kind, id:opts.id, par:opts.par, twostar:opts.twostar,
+    running:true, candNote:-1, candCount:0, tapMode:!!tapMode, startTime:null };
+  document.getElementById("sessLabel").textContent=opts.label;
+  document.getElementById("fallbackWrap").style.display = tapMode ? "block" : "none";
+  if(tapMode) buildFallbackKeys();
+  const tEl=document.getElementById("playTimer"); if(tEl){ tEl.style.display=opts.timed?"block":"none"; tEl.textContent="0.0s"; }
+  showPlayPanel("playSession"); setMicDot(!tapMode);
+  renderSeqStrip(); showTarget(); updateScore();
+  document.getElementById("heard").textContent = tapMode ? "tap the note you played" : "listening…";
+  if(!tapMode) rafId=requestAnimationFrame(tick);
+}
+function startScale(id, tapMode){ const S=SCALES.find(x=>x.id===id); if(!S) return;
+  beginSession(S.notes, {strict:true, timed:true, kind:"scale", id, par:S.par, twostar:S.twostar, label:"Scale Lab · "+S.name}, tapMode); }
+function startSong(id, tapMode){ const S=SONGS.find(x=>x.id===id); if(!S) return;
+  beginSession(S.notes, {strict:true, timed:false, kind:"song", id, label:"Song · "+S.name}, tapMode); }
+
+async function finishScale(ps){
+  const total=ps.seq.length, correct=ps.hits, acc=correct/total;
+  const elapsed=Math.round(performance.now()-(ps.startTime||performance.now()));
+  const stars=scaleStars(acc, elapsed, ps.par, ps.twostar), xp=10+stars*8;
+  state.play.xp=(state.play.xp||0)+xp;
+  if(!state.scales) state.scales={};
+  const prev=state.scales[ps.id]||{};
+  state.scales[ps.id]={done:true, plays:(prev.plays||0)+1, bestStars:Math.max(prev.bestStars||0,stars), bestTime: prev.bestTime? Math.min(prev.bestTime,elapsed):elapsed };
+  const d=derive(state); const newly=checkAchievements(d); await saveState(state);
+  renderHeader(d); renderProgress(d); renderScaleCards(); renderSongCards(); renderTodayExtras(d);
+  retryFn=()=>startScale(ps.id, ps.tapMode); nextFn=null;
+  renderResult({ big:"★".repeat(stars)+"<span style='opacity:.3'>"+"★".repeat(3-stars)+"</span>",
+    line:`${(elapsed/1000).toFixed(1)}s · ${correct}/${total} notes${acc>=1?" clean":""}`,
+    tiles:[{n:(elapsed/1000).toFixed(1)+"s",l:"Time"},{n:stars+"★",l:"Stars",color:"var(--brass-bright)"},{n:"+"+xp,l:"XP",color:"var(--brass-bright)"}], showNext:false });
+  if(!ps.tapMode) releaseMic(); setMicDot(false); newly.forEach(showToast);
+}
+async function finishSong(ps){
+  const total=ps.seq.length, correct=ps.hits, perfect=ps.miss===0, xp=correct*2+20+(perfect?10:0);
+  state.play.xp=(state.play.xp||0)+xp;
+  if(!state.songs) state.songs={};
+  const prev=state.songs[ps.id]||{};
+  state.songs[ps.id]={done:true, total, bestCorrect:Math.max(prev.bestCorrect||0,correct), perfect:prev.perfect||perfect};
+  const d=derive(state); const newly=checkAchievements(d); await saveState(state);
+  renderHeader(d); renderProgress(d); renderSongCards(); renderScaleCards(); renderTodayExtras(d);
+  retryFn=()=>startSong(ps.id, ps.tapMode); nextFn=null;
+  renderResult({ big:correct+" / "+total, line: perfect?"Perfect performance! 🎹":`${total-correct} missed`,
+    tiles:[{n:correct,l:"Correct",color:"var(--good)"},{n:total-correct,l:"Missed",color:"var(--bad)"},{n:"+"+xp,l:"XP",color:"var(--brass-bright)"}], showNext:false });
+  if(!ps.tapMode) releaseMic(); setMicDot(false); newly.forEach(showToast);
+}
+function renderResult(o){
+  showPlayPanel("playResult");
+  document.getElementById("resultBig").innerHTML=o.big;
+  document.getElementById("resultLine").textContent=o.line||"";
+  document.getElementById("resultScore").innerHTML=o.tiles.map(t=>`<div class="ps"><div class="psn"${t.color?` style="color:${t.color}"`:""}>${t.n}</div><div class="psl">${t.l}</div></div>`).join("");
+  const next=document.getElementById("playNext");
+  if(o.showNext){ next.style.display=""; next.textContent=o.nextLabel||"Next →"; } else next.style.display="none";
+}
+function renderScaleCards(){
+  const wrap=document.getElementById("scaleCards"); if(!wrap) return; wrap.innerHTML="";
+  const sc=state.scales||{};
+  SCALES.forEach(S=>{ const rec=sc[S.id], stars=rec?rec.bestStars:0;
+    const badge = stars>0? stars+"★" : "♪";
+    const best = rec? `best ${(rec.bestTime/1000).toFixed(1)}s · ${"★".repeat(stars)}${"☆".repeat(3-stars)}` : "not played yet";
+    const el=document.createElement("div"); el.className="level-card"+(rec?" done":"");
+    el.innerHTML=`<div class="level-badge">${badge}</div><div class="level-info"><div class="lt">${S.name}</div><div class="ld">${S.notes.length} notes — race the clock, aim for 3 stars.</div><div class="lb">${best}</div></div>`;
+    el.addEventListener("click",()=>startScale(S.id,false)); wrap.appendChild(el); });
+}
+function renderSongCards(){
+  const wrap=document.getElementById("songCards"); if(!wrap) return; wrap.innerHTML="";
+  const d=derive(state), songs=state.songs||{};
+  SONGS.forEach(S=>{ const unlocked=songUnlocked(S,d), rec=songs[S.id];
+    const req = S.need.level ? `🔒 Reach Level ${S.need.level} to unlock` : `🔒 Earn ${S.need.stars}★ on ${(SCALES.find(x=>x.id===S.need.scale)||{}).name} to unlock`;
+    const badge = (rec&&rec.done)? "✓" : (unlocked?"♫":"🔒");
+    const best = (rec&&rec.done)? `best ${rec.bestCorrect}/${rec.total}${rec.perfect?" · perfect!":""}` : (unlocked? S.by : req);
+    const el=document.createElement("div"); el.className="level-card"+(rec&&rec.done?" done":"")+(unlocked?"":" locked");
+    el.innerHTML=`<div class="level-badge">${badge}</div><div class="level-info"><div class="lt">${S.name}</div><div class="ld">${unlocked? S.notes.length+" notes — play the melody through." : req}</div><div class="lb">${best}</div></div>`;
+    if(unlocked) el.addEventListener("click",()=>startSong(S.id,false)); wrap.appendChild(el); });
+}
+
+/* --- today extras: banner + roulette + keep-alive --- */
+function pickMotivation(d){
+  const practicedToday=(d.byDay[todayStr()]?.min||0)>0, s=d.streak, best=d.best;
+  if(practicedToday) return {ic:"🎹", text:`You showed up today — ${s}-day streak and counting. That's how it's built.`};
+  if(s>0 && s>=best)   return {ic:"🔥", text:`You're on your longest streak ever — ${s} days. Don't let today be the one that breaks it.`};
+  if(s>0 && s===best-1)return {ic:"🔥", text:`One day from your record of ${best}. Practice now to tie it.`};
+  if(s>0)              return {ic:"🔥", text:`Your ${s}-day streak is on the line. A few minutes today keeps it alive.`};
+  return {ic:"🎹", text:`Pianists practice today. Be one — even five minutes counts.`};
+}
+function renderTodayExtras(d){
+  const b=document.getElementById("motivBanner"); if(b){ const m=pickMotivation(d);
+    const fz=d.freezeTokens>0? ` <span style="opacity:.8">· ❄ ${d.freezeTokens} freeze${d.freezeTokens>1?"s":""} ready</span>`:"";
+    b.innerHTML=`<span class="mb-ic">${m.ic}</span><span>${m.text}${fz}</span>`; }
+  const rc=document.getElementById("rouletteCard"); if(rc){ const r=todaysRoulette();
+    const done=((state.roulette&&state.roulette.dates)||[]).includes(todayStr());
+    rc.innerHTML=`<div class="rc-label">Today's scale roulette</div><div class="rc-scale">${r.scale.name}</div>`
+      +`<div class="rc-twist">Twist of the day: <b>${r.twist}</b></div>`
+      +`<div class="rc-actions"><button class="btn primary" id="rouTry" style="font-size:13px;padding:9px 16px">Play in Scale Lab →</button>`
+      +`<button class="btn" id="rouDone" style="font-size:13px;padding:9px 16px"${done?" disabled":""}>${done?"Done today ✓":"Mark done (+5 XP)"}</button></div>`;
+    document.getElementById("rouTry").addEventListener("click",()=>{ switchTab("play"); startScale(r.scale.id,false); });
+    const rd=document.getElementById("rouDone"); if(!done) rd.addEventListener("click",markRouletteDone);
+  }
+}
+async function markRouletteDone(){
+  if(!state.roulette) state.roulette={dates:[]};
+  const t=todayStr(); if(state.roulette.dates.includes(t)) return;
+  state.roulette.dates.push(t); state.play.xp=(state.play.xp||0)+5;
+  const d=derive(state); const newly=checkAchievements(d); await saveState(state);
+  renderHeader(d); renderProgress(d); renderTodayExtras(d);
+  showToast({ic:"🎲", nm:"Scale roulette done!"}); newly.forEach(showToast);
+}
+async function logKeepAlive(){
+  state.sessions.push({date:todayStr(), min:2, segs:[], notes:"keep-alive", xp:2, hour:new Date().getHours(), keepAlive:true});
+  reconcileStreak(state);
+  const d=derive(state); const newly=checkAchievements(d); await saveState(state);
+  renderHeader(d); renderProgress(d); renderLog(); renderTodayExtras(d);
+  showToast({ic:"❄", nm:"Streak kept alive!"}); newly.forEach(showToast);
+}
+
+/* --- real-life rewards --- */
+function renderRewards(d){
+  const list=document.getElementById("rewardList"); if(!list) return; list.innerHTML="";
+  const rewards=state.rewards||[];
+  if(!rewards.length){ list.innerHTML=`<div class="empty" style="padding:22px">No rewards yet. Add one above — like "new headphones" at 500 XP.</div>`; return; }
+  rewards.forEach(r=>{
+    const pct=Math.min(100, Math.round(d.totalXP/r.cost*100)), can=d.totalXP>=r.cost && !r.claimed;
+    const row=document.createElement("div"); row.className="reward-row"+(r.claimed?" claimed":"");
+    row.innerHTML=`<div class="reward-main"><div class="reward-txt${r.claimed?' claimed':''}">${escapeHtml(r.text)}</div>`
+      +`<div class="reward-bar"><i style="width:${pct}%"></i></div>`
+      +`<div class="reward-meta">${Math.round(d.totalXP)} / ${r.cost} XP${r.claimed?" · claimed 🎉":(can?" · ready to claim!":"")}</div></div>`
+      +(r.claimed? `<span class="reward-claim got">✓ Claimed</span>` : `<button class="reward-claim" data-id="${r.id}"${can?"":" disabled"}>Claim</button>`)
+      +`<button class="reward-del" data-del="${r.id}" title="remove">✕</button>`;
+    list.appendChild(row);
+  });
+  list.querySelectorAll(".reward-claim[data-id]").forEach(b=>b.addEventListener("click",()=>claimReward(b.dataset.id)));
+  list.querySelectorAll(".reward-del").forEach(b=>b.addEventListener("click",()=>delReward(b.dataset.del)));
+}
+async function addReward(){
+  const txt=document.getElementById("rwText").value.trim(); let cost=parseInt(document.getElementById("rwCost").value);
+  if(!txt) return; if(!cost||cost<10) cost=100;
+  if(!state.rewards) state.rewards=[];
+  state.rewards.push({id:"r"+Date.now(), text:txt, cost, claimed:false});
+  document.getElementById("rwText").value=""; document.getElementById("rwCost").value="";
+  await saveState(state); renderRewards(derive(state));
+}
+async function claimReward(id){
+  const r=(state.rewards||[]).find(x=>x.id===id); if(!r||r.claimed) return; r.claimed=true;
+  const d=derive(state); const newly=checkAchievements(d); await saveState(state);
+  renderProgress(d); showToast({ic:"🎁", nm:"Reward claimed!"}); newly.forEach(showToast);
+}
+async function delReward(id){ state.rewards=(state.rewards||[]).filter(x=>x.id!==id); await saveState(state); renderRewards(derive(state)); }
+
+/* --- month chain calendar --- */
+let calMonth=null;
+function renderChain(){
+  const grid=document.getElementById("chainGrid"); if(!grid) return;
+  if(!calMonth) calMonth=new Date();
+  const year=calMonth.getFullYear(), mon=calMonth.getMonth();
+  const lbl=document.getElementById("calLabel"); if(lbl) lbl.textContent=["January","February","March","April","May","June","July","August","September","October","November","December"][mon]+" "+year;
+  grid.innerHTML="";
+  ["S","M","T","W","T","F","S"].forEach(x=>{ const h=document.createElement("div"); h.className="chain-dow"; h.textContent=x; grid.appendChild(h); });
+  const first=new Date(year,mon,1).getDay(), dim=new Date(year,mon+1,0).getDate();
+  const byDay={}; state.sessions.forEach(s=>{ byDay[s.date]=(byDay[s.date]||0)+s.min; });
+  const frozen=new Set((state.freeze&&state.freeze.frozenDays)||[]), t=todayStr();
+  for(let i=0;i<first;i++){ const c=document.createElement("div"); c.className="cal-cell empty"; grid.appendChild(c); }
+  for(let day=1;day<=dim;day++){
+    const ds=year+"-"+String(mon+1).padStart(2,"0")+"-"+String(day).padStart(2,"0");
+    const mins=byDay[ds]||0, c=document.createElement("div"); c.className="cal-cell"; c.textContent=day;
+    if(ds>t) c.classList.add("future");
+    if(ds===t) c.classList.add("today");
+    if(mins>0){ c.classList.add(mins>=30?"p3":mins>=15?"p2":"p1"); c.title=mins+" min"; }
+    else if(frozen.has(ds)){ c.classList.add("frozen"); c.textContent="❄"; c.title="streak freeze"; }
+    grid.appendChild(c);
+  }
+  const lg=document.getElementById("chainLegend"); if(lg) lg.innerHTML=`<span><i style="background:#3a4a30"></i>under 15m</span><span><i style="background:#56703f"></i>15–30m</span><span><i style="background:#6E8B5B"></i>30m+</span><span><i style="background:#2d4a63"></i>freeze</span>`;
+}
+
 /* ============ TABS / INIT ============ */
-function refreshAll(){ const d=derive(state); renderHeader(d); renderProgress(d); renderLog(); }
+function refreshAll(){ const d=derive(state); renderHeader(d); renderProgress(d); renderLog(); renderTodayExtras(d); }
 function switchTab(v){
   if(v!=="play" && (micStream || (playState&&playState.running))){ if(playState) playState.running=false; releaseMic(); setMicDot(false); showPlayPanel("playStart"); playState=null; }
   document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.v===v));
@@ -1094,9 +1434,17 @@ function switchTab(v){
 
 async function init(){
   state=await loadState();
+  const rec=reconcileStreak(state); await saveState(state);
   renderItinerary(); renderLearnVisuals(); refreshAll(); updateClock();
+  renderScaleCards(); renderSongCards();
+  if(rec.usedFreeze) showToast({ic:"❄", nm:"Streak freeze used — streak saved!"});
 
   document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>switchTab(t.dataset.v)));
+  document.getElementById("keepAliveBtn").addEventListener("click",logKeepAlive);
+  document.getElementById("rwAdd").addEventListener("click",addReward);
+  document.getElementById("rwText").addEventListener("keydown",e=>{ if(e.key==="Enter") addReward(); });
+  document.getElementById("calPrev").addEventListener("click",()=>{ calMonth=new Date(calMonth.getFullYear(), calMonth.getMonth()-1, 1); renderChain(); });
+  document.getElementById("calNext").addEventListener("click",()=>{ calMonth=new Date(calMonth.getFullYear(), calMonth.getMonth()+1, 1); renderChain(); });
 
   document.getElementById("startBtn").addEventListener("click",()=>{
     timerOn=!timerOn; document.getElementById("startBtn").textContent=timerOn?"Pause":"Resume";
@@ -1122,18 +1470,18 @@ async function init(){
 
   renderLevelCards();
   document.getElementById("playStop").addEventListener("click",()=>stopPlaySession(false));
-  document.getElementById("playBack").addEventListener("click",()=>{ showPlayPanel("playStart"); renderLevelCards(); });
-  document.getElementById("playRetry").addEventListener("click",()=>startLevel(pendingLevel,false));
-  document.getElementById("playNext").addEventListener("click",()=>{ if(pendingLevel<PLAY_LEVELS.length) startLevel(pendingLevel+1,false); });
+  document.getElementById("playBack").addEventListener("click",()=>{ showPlayPanel("playStart"); renderLevelCards(); renderScaleCards(); renderSongCards(); });
+  document.getElementById("playRetry").addEventListener("click",()=>{ if(retryFn) retryFn(); });
+  document.getElementById("playNext").addEventListener("click",()=>{ if(nextFn) nextFn(); });
 
   buildGsLegend(); renderGrandStaff();
   document.getElementById("gsIn").addEventListener("click",()=>{ gsZoom=Math.min(2.6, gsZoom+0.25); applyGsZoom(); });
   document.getElementById("gsOut").addEventListener("click",()=>{ gsZoom=Math.max(0.55, gsZoom-0.25); applyGsZoom(); });
 
   document.getElementById("resetAll").addEventListener("click",async()=>{
-    if(confirm("Reset ALL progress — sessions, XP, levels, achievements and quiz score? This can't be undone.")){
-      state=defaultState(); await saveState(state); todayChecks=new Set(); elapsed=0;
-      renderItinerary(); refreshAll(); updateClock(); endQuiz();
+    if(confirm("Reset ALL progress — sessions, XP, levels, achievements, scales, songs, rewards and streak freezes? This can't be undone.")){
+      state=defaultState(); await saveState(state); todayChecks=new Set(); elapsed=0; calMonth=null;
+      renderItinerary(); refreshAll(); updateClock(); endQuiz(); renderScaleCards(); renderSongCards();
     }
   });
 }
