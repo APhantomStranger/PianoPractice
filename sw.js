@@ -1,5 +1,5 @@
 /* Practice Room service worker — offline app shell + fresh-when-online */
-const CACHE = 'practice-room-v2_1';
+const CACHE = 'practice-room-v2_2';
 const SHELL = ['./', './index.html', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
