@@ -2,8 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Practice Room — Piano Tracker</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#231A12">
+<meta name="description" content="A daily piano practice studio: routine, note trainer, play-along mic mode, streaks, and rewards.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Practice Room">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -287,7 +296,7 @@
   <header>
     <div class="brand">
       <h1>Practice <span class="accent">Room</span></h1>
-      <span class="tag">your daily piano studio · v2.0</span>
+      <span class="tag">your daily piano studio · v2.1</span>
     </div>
     <div class="statusbar">
       <div class="panel lvlpanel">
@@ -1486,6 +1495,11 @@ async function init(){
   });
 }
 init();
+
+/* PWA: register the service worker so the app installs and runs offline */
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=>{ navigator.serviceWorker.register('sw.js').catch(e=>console.warn('SW registration failed', e)); });
+}
 </script>
 </body>
 </html>
